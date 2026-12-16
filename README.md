@@ -5,7 +5,7 @@ A quiet breathing timer with a gently animated pace and optional locally generat
 ## Features
 
 - Guided inhale, pause and exhale cycle.
-- Choose a one-, three- or five-minute session and end it at any time.
+- Set a session duration from one to thirty minutes and end it at any time.
 - Optional sound with a volume control; no audio is played automatically.
 - Responsive layout and reduced-motion support.
 

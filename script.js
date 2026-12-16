@@ -34,7 +34,10 @@ function finish() {
   startButton.disabled = false; stopButton.disabled = true;
 }
 function begin() {
-  running = true; elapsed = 0; remaining = Number(document.querySelector("#duration").value) * 60;
+  const durationField = document.querySelector("#duration");
+  const duration = Math.min(30, Math.max(1, Number(durationField.value) || 3));
+  durationField.value = String(duration);
+  running = true; elapsed = 0; remaining = duration * 60;
   document.querySelector("#complete").textContent = "";
   startButton.disabled = true; stopButton.disabled = false;
   document.querySelector("#guidance").textContent = "Let the breath arrive gently.";
