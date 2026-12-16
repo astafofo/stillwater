@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#e9f0ef">
+  <title>Stillwater — take a breath</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header><a href="./" class="brand">stillwater<span> / A BREATHING SPACE</span></a><span>NO PERFECT BREATH REQUIRED</span></header>
+  <main>
+    <section class="intro"><p class="eyebrow">A MOMENT TO COME BACK TO YOURSELF</p><h1>Nothing to solve.<br><em>Just breathe.</em></h1><p>Follow the circle at a pace that feels comfortable.</p></section>
+    <section class="practice">
+      <div class="breath" id="breath"><div class="breath-core"><span id="phase">Ready</span><strong id="countdown">—</strong></div></div>
+      <p class="guidance" id="guidance">When you’re ready, begin a gentle breathing rhythm.</p>
+      <div class="session-controls"><label for="duration">SESSION</label><select id="duration"><option value="1">1 minute</option><option value="3" selected>3 minutes</option><option value="5">5 minutes</option></select><button id="start" type="button">Begin session</button><button id="stop" type="button" disabled>End</button></div>
+    </section>
+    <section class="sound-panel"><div><span class="eyebrow">OPTIONAL AMBIENCE</span><p>A soft, locally generated tone.</p></div><button id="sound" type="button" aria-pressed="false">Sound off</button><label class="sr-only" for="volume">Ambience volume</label><input id="volume" type="range" min="0" max="100" value="15"></section>
+    <p id="complete" class="complete" aria-live="polite"></p>
+  </main>
+  <footer><span>PAUSE WHENEVER YOU NEED TO</span><span>Sound and breath timing are optional.</span></footer>
+  <img src="assets/ripples.svg" alt="" class="ripples" aria-hidden="true">
+</body>
+</html>
